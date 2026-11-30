@@ -1,1 +1,1 @@
-run 45198186326: openbook rows(open positions)=6462 at 2026-11-23T14:56:49Z; raw shard jsonl in run artifacts
+run 46452541994: openbook rows(open positions)=6525 at 2026-11-30T15:46:18Z; raw shard jsonl in run artifacts
