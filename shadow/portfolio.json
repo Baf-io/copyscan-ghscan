@@ -1,21 +1,21 @@
 {
- "ts": 1797258107,
+ "ts": 1797343363,
  "method": "forward-Kelly x corr-tax",
  "n_active": 18,
  "n_mature": 18,
- "cum_ret_pct": 4.0933,
- "max_dd_pct": 1.3838,
- "sharpe_ann": 3.214,
- "n_points": 443,
+ "cum_ret_pct": 4.6693,
+ "max_dd_pct": 3.8568,
+ "sharpe_ann": 1.87,
+ "n_points": 444,
  "weights": {
-  "0x07c38f7b7d3341e1c1d7fbe6f03ae7183bdf8684": 0.0,
+  "0x07c38f7b7d3341e1c1d7fbe6f03ae7183bdf8684": 0.1368,
   "0x0c5ba524dd2e2453e63cda7fe2b9c8755ca0f5c9": 0.0,
   "0x1ad3e63b2b0e86c8eb37158ab15fc088b0c50ae3": 0.0,
   "0x22dfa5d3751aa194a119a4eaebce903cc5a635b5": 0.3,
   "0x27a694f072df54b099fa5e09929f5f6f02a21801": 0.0,
   "0x2c8472e807372f7cb7d318efc9811a891f8e1b08": 0.0,
   "0x2ce673a51a1fd838c2ee2bf6912d320ca340a5c5": 0.0,
-  "0x421349d8252db91af2f29b310d33020cb0ca2e97": 0.1786,
+  "0x421349d8252db91af2f29b310d33020cb0ca2e97": 0.1175,
   "0x422c3cf3457a85e9f369242340c023a72a4d6374": 0.0,
   "0x55580d0f3b6f3ae1587c5e5cbf83d94f5c6c9e9e": 0.0,
   "0x5b134297a8999e4838091aec51dd6729862dec0d": 0.0,
@@ -24,7 +24,7 @@
   "0x90466dd1e02f5ac3455b2b29a68f3d9914179b43": 0.0,
   "0x9f68de8f621547da9040ade94e4811916597b445": 0.0,
   "0xae4bc1deea405ab6c199d80c231b42e8fc80ec34": 0.0,
-  "0xb29dcc38ed9e8e53051ccbb541601ae61437f100": 0.2214,
+  "0xb29dcc38ed9e8e53051ccbb541601ae61437f100": 0.1457,
   "0xfac6c2ab9b9e0ed61aea388eb1e7f755811b9fa3": 0.0
  },
  "leads": [
@@ -43,8 +43,8 @@
    "addr": "0x6598f1b6d0e3650b106e150e53cc81dd6578655c",
    "w": 0.3,
    "cum_ret_pct": 3.391,
-   "samples": 331,
-   "days": 122.22,
+   "samples": 332,
+   "days": 123.2,
    "crowd": 0.058,
    "coins": [
     "HYPE"
@@ -52,7 +52,7 @@
   },
   {
    "addr": "0xb29dcc38ed9e8e53051ccbb541601ae61437f100",
-   "w": 0.2214,
+   "w": 0.1457,
    "cum_ret_pct": -0.104,
    "samples": 55,
    "days": 10.81,
@@ -62,26 +62,26 @@
    ]
   },
   {
+   "addr": "0x07c38f7b7d3341e1c1d7fbe6f03ae7183bdf8684",
+   "w": 0.1368,
+   "cum_ret_pct": 4.155,
+   "samples": 348,
+   "days": 123.2,
+   "crowd": 0.167,
+   "coins": [
+    "HYPE",
+    "SOL"
+   ]
+  },
+  {
    "addr": "0x421349d8252db91af2f29b310d33020cb0ca2e97",
-   "w": 0.1786,
+   "w": 0.1175,
    "cum_ret_pct": 0.007,
    "samples": 39,
    "days": 23.8,
    "crowd": 2.468,
    "coins": [
     "HYPE"
-   ]
-  },
-  {
-   "addr": "0x07c38f7b7d3341e1c1d7fbe6f03ae7183bdf8684",
-   "w": 0.0,
-   "cum_ret_pct": -6.724,
-   "samples": 347,
-   "days": 122.22,
-   "crowd": 0.179,
-   "coins": [
-    "HYPE",
-    "SOL"
    ]
   },
   {
@@ -100,8 +100,8 @@
    "addr": "0x1ad3e63b2b0e86c8eb37158ab15fc088b0c50ae3",
    "w": 0.0,
    "cum_ret_pct": -11.244,
-   "samples": 74,
-   "days": 122.22,
+   "samples": 75,
+   "days": 123.2,
    "crowd": 0.0,
    "coins": [
     "HYPE"
@@ -110,10 +110,10 @@
   {
    "addr": "0x27a694f072df54b099fa5e09929f5f6f02a21801",
    "w": 0.0,
-   "cum_ret_pct": -4.974,
-   "samples": 326,
-   "days": 122.22,
-   "crowd": 0.237,
+   "cum_ret_pct": -4.958,
+   "samples": 327,
+   "days": 123.2,
+   "crowd": 0.226,
    "coins": [
     "HYPE"
    ]
@@ -155,8 +155,8 @@
    "addr": "0x55580d0f3b6f3ae1587c5e5cbf83d94f5c6c9e9e",
    "w": 0.0,
    "cum_ret_pct": -6.428,
-   "samples": 383,
-   "days": 122.22,
+   "samples": 384,
+   "days": 123.2,
    "crowd": 1.041,
    "coins": [
     "HYPE"
